@@ -1,16 +1,25 @@
-## Hi there 👋
+## Shamsuddeen K S
 
-<!--
-**shamsu07/shamsu07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer. Built fintech infrastructure from scratch as a founding engineer — 50K+ customers, 20K+ agents, $60M+ AUM, 99.99% uptime on GCP/Kubernetes.
 
-Here are some ideas to get you started:
+I work on systems where correctness is non-negotiable: order processing, event pipelines, distributed coordination, and LLM-powered automation at production scale.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+**Current focus**
+
+- Distributed systems and event-driven architecture (Kafka, Spring Boot, GCP/GKE)
+- LLM integration without frameworks — direct API, structured tool use, multi-agent orchestration
+- Performance engineering: lock-free data structures, zero-allocation steady-state, JMH benchmarking
+
+---
+
+**Stack**
+
+Java · Spring Boot · Apache Kafka · PostgreSQL · Redis · Python · AI agents 
+GCP · Kubernetes (GKE) · Docker · GitHub Actions  
+LLM APIs · Prometheus · Grafana
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/shamsuddeenks) · [Email](mailto:shamsuddeenks@gmail.com)
