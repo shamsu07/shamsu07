@@ -1,25 +1,27 @@
-## Shamsuddeen K S
+# Shamsuddeen K S
 
-Backend engineer. Built fintech infrastructure from scratch as a founding engineer — 50K+ customers, 20K+ agents, $60M+ AUM, 99.99% uptime on GCP/Kubernetes.
+Backend and AI infrastructure engineer building production systems across fintech, distributed systems, and LLM-powered automation.
 
-I work on systems where correctness is non-negotiable: order processing, event pipelines, distributed coordination, and LLM-powered automation at production scale.
+As a founding backend engineer at WealthRight, I helped build and scale financial infrastructure serving 50,000+ customers and 20,000+ agents, processing $60M+ AUM with 99.99% uptime on GCP/Kubernetes.
 
----
+I care about systems where correctness, latency, and reliability matter: order processing, event pipelines, distributed coordination, Kubernetes services, and production LLM workflows.
 
-**Current focus**
+## Current Focus
 
-- Distributed systems and event-driven architecture (Kafka, Spring Boot, GCP/GKE)
-- LLM integration without frameworks — direct API, structured tool use, multi-agent orchestration
-- Performance engineering: lock-free data structures, zero-allocation steady-state, JMH benchmarking
+- Backend platforms with Java, Spring Boot, Kafka, PostgreSQL, Redis, and GCP/GKE
+- Production AI systems using LLM APIs, RAG, tool calling, structured outputs, and evaluation loops
+- Model-serving infrastructure with vLLM, prefix-cache locality, observability, and latency analysis
+- Performance engineering with lock-free data structures, JMH benchmarking, and low-allocation design
 
----
+## Open Source
 
-**Stack**
+- [Flume](https://github.com/shamsu07/flume): RAG cache compiler and vLLM serving proxy for deterministic long-context reuse
+- [Loom](https://github.com/shamsu07/loom): lock-free Java order matching engine with JMH benchmarks
+- [Nomos](https://github.com/shamsu07/nomos): lightweight Java rule engine with custom parsing and hot reload
+- [Wardens](https://github.com/shamsu07/wardens): multi-agent chaos engineering sandbox with SLO telemetry
 
-Java · Spring Boot · Apache Kafka · PostgreSQL · Redis · Python · AI agents 
-GCP · Kubernetes (GKE) · Docker · GitHub Actions  
-LLM APIs · Prometheus · Grafana
+## Stack
 
----
-
-[LinkedIn](https://www.linkedin.com/in/shamsuddeenks) · [Email](mailto:shamsuddeenks@gmail.com)
+Java · Spring Boot · Kafka · PostgreSQL · Redis · Python · FastAPI  
+GCP · Kubernetes · Docker · GitHub Actions · Prometheus · Grafana  
+LLM APIs · RAG · vLLM · AI Agents · Structured Outputs
