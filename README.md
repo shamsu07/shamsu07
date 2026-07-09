@@ -2,7 +2,7 @@
 
 Backend and AI infrastructure engineer building production systems across fintech, distributed systems, and LLM-powered automation.
 
-As a founding backend engineer at WealthRight, I helped build and scale financial infrastructure serving 50,000+ customers and 20,000+ agents, processing $60M+ AUM with 99.99% uptime on GCP/Kubernetes.
+As a founding backend engineer at WealthRight, I helped build and scale financial infrastructure serving 50,000+ customers and 1,000+ agents, processing $60M+ AUM with 99.99% uptime on GCP/Kubernetes.
 
 I care about systems where correctness, latency, and reliability matter: order processing, event pipelines, distributed coordination, Kubernetes services, and production LLM workflows.
 
