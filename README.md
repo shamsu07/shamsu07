@@ -8,8 +8,8 @@ I care about systems where correctness, latency, and reliability matter: order p
 
 ## Current Focus
 
-- Backend platforms with Java, Spring Boot, Kafka, PostgreSQL, Redis, and GCP/GKE
-- Production AI systems using LLM APIs, RAG, tool calling, structured outputs, and evaluation loops
+- Backend platforms with Python, Java, FastAPI, Spring Boot, Kafka, PostgreSQL, Redis, and GCP/GKE
+- Production AI systems using LLM APIs, RAG, Pytorch, Pydantic, tool calling, structured outputs, and evaluation loops
 - Model-serving infrastructure with vLLM, prefix-cache locality, observability, and latency analysis
 - Performance engineering with lock-free data structures, JMH benchmarking, and low-allocation design
 
