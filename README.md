@@ -32,3 +32,8 @@ I was the founding engineer at WealthRight, where I worked on core financial ser
 - **[Keel](https://github.com/shamsu07/keel)** helps you check how long your savings would last.
 - **[Loom](https://github.com/shamsu07/loom)** is a Java order book that matches orders by price and arrival time.
 - **[Wardens](https://github.com/shamsu07/wardens)** is a sandbox where agents break a demo app and try to bring it back.
+
+
+## Coming soon
+
+Colossal is infrastructure I’m building to run millions of agents quickly and safely. The repo is private for now.
