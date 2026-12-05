@@ -1,27 +1,34 @@
-# Shamsuddeen K S
+# Hi, I’m Shamsuddeen
 
-Backend and AI infrastructure engineer building production systems across fintech, distributed systems, and LLM-powered automation.
+I was the founding engineer at WealthRight, where I worked on core financial services, the internal CRM, and applied AI systems.
 
-As a founding backend engineer at WealthRight, I helped build and scale financial infrastructure serving 50,000+ customers and 1,000+ agents, processing $60M+ AUM with 99.99% uptime on GCP/Kubernetes.
+## Projects
 
-I care about systems where correctness, latency, and reliability matter: order processing, event pipelines, distributed coordination, Kubernetes services, and production LLM workflows.
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/shamsu07/orange"><img src="https://raw.githubusercontent.com/shamsu07/orange/main/site/assets/orange-icon.png" width="88" height="88" alt=""><br><strong>Orange</strong></a><br>
+      Convert files in Finder. Drag a file, press Shift, and pick a format.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/shamsu07/peel"><img src="https://raw.githubusercontent.com/shamsu07/peel/main/website/public/icon-192.png" width="88" height="88" alt=""><br><strong>Peel</strong></a><br>
+      Make WhatsApp stickers from photos and videos right on your phone.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/shamsu07/flume"><img src="https://raw.githubusercontent.com/shamsu07/flume/main/assets/flume-mark.png" width="88" height="88" alt=""><br><strong>Flume</strong></a><br>
+      Helps vLLM reuse cached context when people ask about the same documents.
+    </td>
+    <td align="center" valign="top">
+      <a href="https://github.com/shamsu07/nomos"><img src="https://raw.githubusercontent.com/shamsu07/nomos/main/docs/assets/nomos-logo.png" height="88" alt=""><br><strong>Nomos</strong></a><br>
+      A Java rule engine that loads new rules while your app is running.
+    </td>
+  </tr>
+</table>
 
-## Current Focus
+## More projects
 
-- Backend platforms with Python, Java, FastAPI, Spring Boot, Kafka, PostgreSQL, Redis, and GCP/GKE
-- Production AI systems using LLM APIs, RAG, Pytorch, Pydantic, tool calling, structured outputs, and evaluation loops
-- Model-serving infrastructure with vLLM, prefix-cache locality, observability, and latency analysis
-- Performance engineering with lock-free data structures, JMH benchmarking, and low-allocation design
-
-## Open Source
-
-- [Flume](https://github.com/shamsu07/flume): RAG cache compiler and vLLM serving proxy for deterministic long-context reuse
-- [Loom](https://github.com/shamsu07/loom): lock-free Java order matching engine with JMH benchmarks
-- [Nomos](https://github.com/shamsu07/nomos): lightweight Java rule engine with custom parsing and hot reload
-- [Wardens](https://github.com/shamsu07/wardens): multi-agent chaos engineering sandbox with SLO telemetry
-
-## Stack
-
-Java · Spring Boot · Kafka · PostgreSQL · Redis · Python · FastAPI  
-GCP · Kubernetes · Docker · GitHub Actions · Prometheus · Grafana  
-LLM APIs · RAG · vLLM · AI Agents · Structured Outputs
+- **[Keel](https://github.com/shamsu07/keel)** helps you check how long your savings would last.
+- **[Loom](https://github.com/shamsu07/loom)** is a Java order book that matches orders by price and arrival time.
+- **[Wardens](https://github.com/shamsu07/wardens)** is a sandbox where agents break a demo app and try to bring it back.
